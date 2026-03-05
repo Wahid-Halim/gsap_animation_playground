@@ -1,14 +1,23 @@
 gsap.to(".card", {
   opacity: 1,
-  duration: 3,
-  scale: 1,
-
   onComplete: () => {
     gsap.to(".card", {
-      y: -20,
-      repeat: -1,
-      yoyo: true,
-      duration: 0.5,
+      x: -200,
+
+      duration: 1,
+      onComplete: () => {
+        gsap.to(".card", {
+          y: 170,
+          duration: 1,
+          onComplete: () => {
+            gsap.to(".card", {
+              y: -100,
+              x: 140,
+              duration: 0.2,
+            });
+          },
+        });
+      },
     });
   },
 });
