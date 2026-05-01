@@ -21,3 +21,28 @@ gsap.to(".card", {
     });
   },
 });
+
+// gsap.to(".card", {
+//   opacity: 1,
+//   onComplete: () => {
+//     gsap.to(".card", {
+//       x: 150,
+//       duration: 1,
+//       onComplete: () => {
+//         gsap.to(".card", {
+//           y: 100,
+//           duration: 1,
+//           ease: "elastic",
+//           onComplete: () => {
+//             gsap.to(".card", {
+//               y: -140,
+//               x: 100,
+//               repeat: -1,
+//               yoyo: true,
+//             });
+//           },
+//         });
+//       },
+//     });
+//   },
+// });
